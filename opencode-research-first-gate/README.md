@@ -4,6 +4,14 @@ Stop your coding agent from implementing from memory. This is a global rule plus
 enforcing hook for [OpenCode](https://opencode.ai) that **blocks mutating tool calls until
 the current turn has actually consulted an external source** for the exact versions in play.
 
+> **Claude Code users:** there is a sibling plugin that enforces the same rule for
+> [Claude Code](https://code.claude.com), as hooks instead of a plugin module —
+> [`claude-research-gate`](../claude-research-gate). It adds a periodic re-arm (a nudge to
+> research the current work every 5 minutes during long turns) on top of the same
+> per-turn block. Install it with
+> `/plugin marketplace add arvindg4u/allrounder-fixes` then
+> `/plugin install research-gate@allrounder-fixes`.
+
 Your training data is frozen. It goes stale, it gets details subtly wrong, and it invents
 APIs that never existed. A system prompt that says "please research first" is easy to
 ignore. This one refuses the `write` call.
