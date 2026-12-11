@@ -1,0 +1,15 @@
+{
+  "name": "research-gate",
+  "version": "0.1.0",
+  "description": "Enforces a research-first workflow: blocks mutating tool calls (Write/Edit, mutating Bash, Agent/Workflow, mutating MCP tools) until the current turn has completed an external lookup. Port of the OpenCode research-first-gate.",
+  "author": {
+    "name": "arvindg4u"
+  },
+  "keywords": [
+    "hooks",
+    "research",
+    "guardrail",
+    "workflow",
+    "verification"
+  ]
+}
