@@ -1,0 +1,39 @@
+{
+  "name": "allrounder-fixes",
+  "owner": {
+    "name": "arvindg4u"
+  },
+  "metadata": {
+    "description": "Practical Claude Code plugins and fixes from allrounder-fixes."
+  },
+  "plugins": [
+    {
+      "name": "research-gate",
+      "source": "./claude-research-gate",
+      "description": "Mechanically enforces a research-first workflow: blocks mutating tool calls (Write/Edit, mutating Bash, Agent/Workflow, mutating MCP) until the current turn has consulted an external source, re-arms every user turn, and re-checks every 5 minutes during long autonomous turns. Claude Code port of opencode-research-first-gate.",
+      "version": "0.1.0",
+      "author": {
+        "name": "arvindg4u"
+      },
+      "homepage": "https://github.com/arvindg4u/allrounder-fixes/tree/main/claude-research-gate",
+      "repository": "https://github.com/arvindg4u/allrounder-fixes",
+      "license": "MIT",
+      "keywords": [
+        "hooks",
+        "research",
+        "guardrail",
+        "workflow",
+        "verification",
+        "research-first"
+      ],
+      "category": "workflow",
+      "tags": [
+        "hooks",
+        "research",
+        "guardrail",
+        "workflow"
+      ],
+      "strict": false
+    }
+  ]
+}
