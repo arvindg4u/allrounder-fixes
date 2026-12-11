@@ -1,6 +1,10 @@
 # allrounder-fixes
 Collection of practical fixes and scripts
 
+[![Claude Code plugin marketplace](https://img.shields.io/badge/Claude%20Code-plugin%20marketplace-8A2BE2)](https://github.com/arvindg4u/allrounder-fixes)
+[![research-gate](https://img.shields.io/badge/plugin-research--gate-blue)](claude-research-gate)
+[![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+
 ## Plugins (Claude Code)
 
 This repo is also a Claude Code **plugin marketplace**:
